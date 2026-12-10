@@ -70,3 +70,22 @@ The first version of this was made with Arduino. The Arduino I was using was too
 ### Regulator Low-Voltage Cutoff
  - https://www.pololu.com/product/2871
  - https://www.pololu.com/product/2873
+
+
+## Links
+https://www.segger.com/downloads/jlink/JLink_Windows_V944_x86_64.exe
+https://marketplace.visualstudio.com/items?itemName=nordic-semiconductor.nrf-connect-extension-pack
+https://docs.nordicsemi.com/r/bundle/nrf-connect-vscode/page/guides/extension_migrate_sdk.html
+https://www.thisisant.com/my-ant/get-an-evaluation-stack/success
+https://docs.nordicsemi.com/r/bundle/nrf-connect-vscode/page/guides/extension_migrate_sdk.html
+https://docs.nordicsemi.com/r/bundle/nrf-connect-vscode/page/guides/build_bind_tasks.html
+https://nrfconnect.github.io/ncs-app-index/
+https://ant-nrfconnect.github.io/doc/getting_started.html#id2
+https://nrfconnectdocs.nordicsemi.com/ncs/latest/zephyr/hardware/porting/board_porting.html#board_terminology
+https://www.google.com/search?q=ANT+for+nRF+Connect+SDK+custom+board&oq=ANT+for+nRF+Connect+SDK+custom+board
+https://github.com/ant-nrfconnect
+https://www.thisisant.com/developer/ant-plus/ant-plus-basics/network-keys
+https://nrfconnectdocs.nordicsemi.com/ncs/latest/zephyr/hardware/porting/board_porting.html#flash-and-debug-support
+
+
+
